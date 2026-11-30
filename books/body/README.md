@@ -4,7 +4,7 @@
 
 本册讲人体与参数化模型。
 
-共 4 章 · 94 页
+共 4 章 · 87 页
 
 [从第 1 章开始](chapters/ch01.md)　·　<a href="https://ai-crystal.github.io/Human-body-Param/output/v3-body.pdf" target="_blank" rel="noopener" data-router-ignore>下载本册 PDF</a>
 
