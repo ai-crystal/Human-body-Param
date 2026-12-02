@@ -48,7 +48,7 @@ $$
 **规则三：最小二乘。**
 
 $$
-\frac{\partial}{\partial\mathbf{w}}\|\mathbf{A}\mathbf{w}-\mathbf{y}\|^2
+\frac{\partial}{\partial\mathbf{w}}\Vert{}\mathbf{A}\mathbf{w}-\mathbf{y}\Vert{}^2
 =2\mathbf{A}^\top(\mathbf{A}\mathbf{w}-\mathbf{y}).
 \tag{A.5}
 $$
