@@ -127,8 +127,41 @@
             });
             return html;
           }
-          hook.beforeEach(function (md) {
+          function currentRoute() {
+            var r = decodeURI(location.hash.replace(/^#\/?/, '').split('?')[0]);
+            if (!r) return 'README.md';
+            if (/\/$/.test(r)) r += 'README.md';
+            if (!/\.[a-z0-9]+$/i.test(r)) r += '.md';
+            return r;
+          }
+          // 册首页、目录里的链接写的是相对路径（chapters/ch02.md），
+          // 这个写法在 GitHub 网页端能点，但 docsify 关掉 relativePath 后会当成站根路径。
+          // 这里按当前所在目录把它补成全路径。
+          function absolutizeLinks(md, route) {
+            var dir = route.replace(/[^\/]*$/, '');
+            return md.replace(/\]\((?!\/|https?:|#|mailto:)([^)\s]+\.md)(#[^)]*)?\)/g,
+              function (m, p, frag) {
+                var stack = dir.split('/').filter(Boolean);
+                p.split('/').forEach(function (seg) {
+                  if (seg === '..') { stack.pop(); }
+                  else if (seg !== '.' && seg !== '') { stack.push(seg); }
+                });
+                return '](/' + stack.join('/') + (frag || '') + ')';
+              });
+          }
+          function preprocess(md) {
+            var route = currentRoute();
+            // 先保护代码块，避免把代码里的示例链接也改了
+            var codes = [];
+            md = md.replace(/```[\s\S]*?```/g, function (m) {
+              codes.push(m); return '@@COD' + (codes.length - 1) + '@@';
+            });
+            md = absolutizeLinks(md, route);
+            md = md.replace(/@@COD(\d+)@@/g, function (_, i) { return codes[+i]; });
             return protectMath(md);
+          }
+          hook.beforeEach(function (md) {
+            return preprocess(md);
           });
           hook.afterEach(function (html) {
             return fixHtml(restoreMath(html), bookOf());
