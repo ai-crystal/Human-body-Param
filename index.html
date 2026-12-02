@@ -83,6 +83,30 @@
           function basePath() {
             return new URL('.', location.href).pathname;   // '/' 或 '/<repo>/'
           }
+          // marked 会把公式里的 \\ 当成“转义的反斜杠”吃掉，矩阵的换行就没了。
+          // 所以先把公式整段换成占位符，渲染完再还原，交给 KaTeX 自己解析。
+          function protectMath(md) {
+            var store = [], codes = [];
+            md = md.replace(/```[\s\S]*?```/g, function (m) {
+              codes.push(m); return '@@COD' + (codes.length - 1) + '@@';
+            });
+            md = md.replace(/\$\$[\s\S]*?\$\$/g, function (m) {
+              store.push(m); return '@@MTH' + (store.length - 1) + '@@';
+            });
+            md = md.replace(/\$[^$\n]+\$/g, function (m) {
+              store.push(m); return '@@MTH' + (store.length - 1) + '@@';
+            });
+            md = md.replace(/@@COD(\d+)@@/g, function (_, i) { return codes[+i]; });
+            window.__MTH = store;
+            return md;
+          }
+          function restoreMath(html) {
+            var store = window.__MTH || [];
+            return html.replace(/@@MTH(\d+)@@/g, function (_, i) {
+              var t = store[+i] || '';
+              return t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+            });
+          }
           function fixHtml(html, book) {
             var base = basePath();
             html = html.replace(/(src=")(?:\.\.\/)?images\//g,
@@ -101,8 +125,11 @@
             });
             return html;
           }
+          hook.beforeEach(function (md) {
+            return protectMath(md);
+          });
           hook.afterEach(function (html) {
-            return fixHtml(html, bookOf());
+            return fixHtml(restoreMath(html), bookOf());
           });
           hook.doneEach(function () {
             var book = bookOf();
@@ -135,6 +162,20 @@
                 ignoredTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
               });
             }
+            // 侧栏、上下页按钮里的标题也会带公式占位符，这里统一还原成纯文本
+            (function restoreTextNodes() {
+              var store = window.__MTH || [];
+              if (!store.length) return;
+              var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null);
+              var n;
+              while ((n = walker.nextNode())) {
+                var v = n.nodeValue;
+                if (!v || v.indexOf('@@MTH') < 0) continue;
+                n.nodeValue = v.replace(/@@MTH(\d+)@@/g, function (_, i) {
+                  return String(store[+i] || '').replace(/\$\$/g, '').replace(/\$/g, '');
+                });
+              }
+            })();
           });
         }
       ]
