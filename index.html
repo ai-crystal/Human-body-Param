@@ -86,7 +86,10 @@
           // marked 会把公式里的 \\ 当成“转义的反斜杠”吃掉，矩阵的换行就没了。
           // 所以先把公式整段换成占位符，渲染完再还原，交给 KaTeX 自己解析。
           function protectMath(md) {
-            var store = [], codes = [];
+            // 侧栏与正文是两次独立的渲染，共用一个只增不减的仓库，
+            // 这样任何一次的占位符编号都能找回自己那段公式。
+            window.__MTH = window.__MTH || [];
+            var store = window.__MTH, codes = [];
             md = md.replace(/```[\s\S]*?```/g, function (m) {
               codes.push(m); return '@@COD' + (codes.length - 1) + '@@';
             });
@@ -97,7 +100,6 @@
               store.push(m); return '@@MTH' + (store.length - 1) + '@@';
             });
             md = md.replace(/@@COD(\d+)@@/g, function (_, i) { return codes[+i]; });
-            window.__MTH = store;
             return md;
           }
           function restoreMath(html) {
