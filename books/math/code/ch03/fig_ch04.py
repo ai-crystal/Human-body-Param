@@ -102,7 +102,7 @@ def fig_pinhole():
     fs.label(ax, -0.30, 3.55,
              "针孔相机（侧视图）：三维点沿光线压到像平面，深度 $Z$ 越大，像越小",
              fs=9.4, ha="left", color=fs.INK)
-    fs.save(fig, "ch03", "fig03-04")
+    fs.save(fig, "ch03", "fig03-06")
 
 
 def fig_mesh():
@@ -125,7 +125,7 @@ def fig_mesh():
     fs.label(ax, 0.86, 0.54, "法线 $\\mathbf{n}$", fs=9, color=fs.GREEN)
     ax.set_xlim(0, 1.15); ax.set_ylim(0, 1.0)
     ax.set_title("三角网格：顶点 + 边 + 面；每个面有朝向，每个顶点可带法线", fontsize=9.8)
-    fs.save(fig, "ch03", "fig03-05")
+    fs.save(fig, "ch03", "fig03-07")
 
 
 if __name__ == "__main__":

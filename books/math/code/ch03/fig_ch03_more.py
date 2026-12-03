@@ -55,7 +55,7 @@ def fig_slerp():
     ax.legend(loc="lower right", fontsize=8.5)
     ax.set_title("转角是否匀速", fontsize=10)
 
-    fs.save(fig, "ch03", "fig03-02")
+    fs.save(fig, "ch03", "fig03-04")
 
 
 def fig_pipeline():
@@ -87,7 +87,7 @@ def fig_pipeline():
     fs.label(ax, 0.008, 0.94, "每一步都是一个矩阵乘法", fs=9, color=fs.MUTED, ha="left")
     fs.label(ax, 0.008, 0.45, "同一个点在各坐标系里的值", fs=9, color=fs.MUTED, ha="left")
     fs.label(ax, 0.5, 0.07, "只有最后一步要除以深度 $Z$", fs=9, color=fs.ACCENT)
-    fs.save(fig, "ch03", "fig03-03")
+    fs.save(fig, "ch03", "fig03-05")
 
 
 if __name__ == "__main__":
