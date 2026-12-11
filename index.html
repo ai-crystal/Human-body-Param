@@ -116,8 +116,9 @@
             // [@key] / [@a,@b] -> 上标编号，点击跳到本册参考文献
             var all = window.CITES_BY_BOOK || {};
             var map = all[book] || {};
-            html = html.replace(/\[@([A-Za-z0-9_,;\s]+)\]/g, function (_, keys) {
-              return keys.split(/[,;]\s*/).map(function (k) {
+            // 键允许连字符；多键可写成 [@a,b] / [@a,@b] / [@a; @b]
+            html = html.replace(/\[@([A-Za-z0-9_\-]+(?:\s*[,;]\s*@?[A-Za-z0-9_\-]+)*)\]/g, function (_, keys) {
+              return keys.split(/[,;]\s*@?/).map(function (k) {
                 k = k.trim();
                 var it = map[k];
                 if (!it) return k;
