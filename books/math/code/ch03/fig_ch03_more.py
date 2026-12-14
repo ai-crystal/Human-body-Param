@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """第 3 章补充插图：四道坐标变换（图 3-3）与两种旋转插值（图 3-2）。"""
 import sys, os
-sys.path.insert(0, r"E:\Study\人体参数化技术\人体参数化技术学习\books\code")
+sys.path.insert(0, r"E:\Study\人工智能系列\人体参数化技术\人体参数化技术学习\books\code")
 import numpy as np
 import matplotlib.pyplot as plt
 import figstyle as fs

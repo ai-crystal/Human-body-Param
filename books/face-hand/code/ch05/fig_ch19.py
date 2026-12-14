@@ -6,10 +6,10 @@ import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib.patches import Circle, Polygon
 
-sys.path.insert(0, "E:/Study/人体参数化技术/人体参数化技术学习/books/code")
+sys.path.insert(0, "E:/Study/人工智能系列/人体参数化技术/人体参数化技术学习/books/code")
 import figstyle as fs
 
-fs.FIGDIR = "E:/Study/人体参数化技术/人体参数化技术学习/books/face-hand/images"
+fs.FIGDIR = "E:/Study/人工智能系列/人体参数化技术/人体参数化技术学习/books/face-hand/images"
 
 ASPECT = 6.5 / 4.6          # 画布宽高比，用于保证圆看起来是圆
 

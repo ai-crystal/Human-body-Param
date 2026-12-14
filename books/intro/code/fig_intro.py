@@ -2,7 +2,7 @@
 """入门册第 3、4 章插图：骨架树、蒙皮权重、扭转、三种监督、两条路线。"""
 import sys, os
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, r"E:\Study\人体参数化技术\人体参数化技术学习\books\code")
+sys.path.insert(0, r"E:\Study\人工智能系列\人体参数化技术\人体参数化技术学习\books\code")
 import numpy as np
 import matplotlib
 matplotlib.use("Agg")

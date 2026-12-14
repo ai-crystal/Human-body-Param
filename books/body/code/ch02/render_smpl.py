@@ -25,8 +25,8 @@ OUT = os.path.join(BOOK, "images", "08", "fig02-04.png")
 
 DEFAULT_MODELS = [
     os.environ.get("SMPL_MODEL", ""),
-    r"E:/Study/人体参数化技术/SMPL-test/models/raw/basicModel_m_lbs_10_207_0_v1.0.0.pkl",
-    r"E:/Study/人体参数化技术/SMPL-test/models/raw/basicModel_f_lbs_10_207_0_v1.0.0.pkl",
+    r"E:/Study/人工智能系列/人体参数化技术/SMPL-test/models/raw/basicModel_m_lbs_10_207_0_v1.0.0.pkl",
+    r"E:/Study/人工智能系列/人体参数化技术/SMPL-test/models/raw/basicModel_f_lbs_10_207_0_v1.0.0.pkl",
 ]
 
 

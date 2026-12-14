@@ -4,10 +4,10 @@ import sys
 import numpy as np
 import matplotlib.pyplot as plt
 
-sys.path.insert(0, "E:/Study/人体参数化技术/人体参数化技术学习/books/code")
+sys.path.insert(0, "E:/Study/人工智能系列/人体参数化技术/人体参数化技术学习/books/code")
 import figstyle as fs
 
-fs.FIGDIR = "E:/Study/人体参数化技术/人体参数化技术学习/books/face-hand/images"
+fs.FIGDIR = "E:/Study/人工智能系列/人体参数化技术/人体参数化技术学习/books/face-hand/images"
 
 W, H = 6.7, 3.55
 

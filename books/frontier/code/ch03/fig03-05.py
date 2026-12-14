@@ -1,11 +1,11 @@
 # -*- coding: utf-8 -*-
 """第 3 章 图 3-5：新物种接入的六步检查单。"""
 import sys, os
-sys.path.insert(0, r"E:\Study\人体参数化技术\人体参数化技术学习\books\code")
+sys.path.insert(0, r"E:\Study\人工智能系列\人体参数化技术\人体参数化技术学习\books\code")
 import matplotlib.pyplot as plt
 import figstyle as fs
 
-fs.FIGDIR = r"E:\Study\人体参数化技术\人体参数化技术学习\books\frontier\images"
+fs.FIGDIR = r"E:\Study\人工智能系列\人体参数化技术\人体参数化技术学习\books\frontier\images"
 
 
 def fig_checklist():

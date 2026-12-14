@@ -6,7 +6,7 @@
 会生成 ../images/07/fig07-01.png 与 fig07-02.png
 """
 import sys, os
-sys.path.insert(0, r"E:\Study\人体参数化技术\人体参数化技术学习\books\code")
+sys.path.insert(0, r"E:\Study\人工智能系列\人体参数化技术\人体参数化技术学习\books\code")
 import numpy as np
 from scipy.optimize import least_squares
 import matplotlib.pyplot as plt

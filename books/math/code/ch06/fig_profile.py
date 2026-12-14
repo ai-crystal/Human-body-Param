@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """第 6 章：ASM 训练学到了什么（逐点灰度剖面）——图 6-5。"""
 import sys, os
-sys.path.insert(0, r"E:\Study\人体参数化技术\人体参数化技术学习\books\code")
+sys.path.insert(0, r"E:\Study\人工智能系列\人体参数化技术\人体参数化技术学习\books\code")
 import numpy as np
 import matplotlib.pyplot as plt
 import figstyle as fs

@@ -12,7 +12,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 BOOK = os.path.dirname(os.path.dirname(HERE))          # books/body
-sys.path.insert(0, r"E:\Study\人体参数化技术\人体参数化技术学习\books\code")
+sys.path.insert(0, r"E:\Study\人工智能系列\人体参数化技术\人体参数化技术学习\books\code")
 sys.path.insert(0, HERE)
 import numpy as np
 import matplotlib
@@ -25,8 +25,8 @@ fs.FIGDIR = os.path.join(BOOK, "images")
 
 CANDIDATES = [
     os.environ.get("SMPL_MODEL", ""),
-    r"E:/Study/人体参数化技术/SMPL-test/models/raw/basicModel_m_lbs_10_207_0_v1.0.0.pkl",
-    r"E:/Study/人体参数化技术/SMPL-test/models/raw/basicModel_f_lbs_10_207_0_v1.0.0.pkl",
+    r"E:/Study/人工智能系列/人体参数化技术/SMPL-test/models/raw/basicModel_m_lbs_10_207_0_v1.0.0.pkl",
+    r"E:/Study/人工智能系列/人体参数化技术/SMPL-test/models/raw/basicModel_f_lbs_10_207_0_v1.0.0.pkl",
 ]
 
 JNAMES = ["骨盆", "左髋", "右髋", "腰椎", "左膝", "右膝", "胸椎", "左踝", "右踝",

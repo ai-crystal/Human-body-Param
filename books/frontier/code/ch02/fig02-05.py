@@ -1,11 +1,11 @@
 # -*- coding: utf-8 -*-
 """第 2 章 图 2-5：五类动物数据的成本—覆盖分布（示意）。"""
 import sys, os
-sys.path.insert(0, r"E:\Study\人体参数化技术\人体参数化技术学习\books\code")
+sys.path.insert(0, r"E:\Study\人工智能系列\人体参数化技术\人体参数化技术学习\books\code")
 import matplotlib.pyplot as plt
 import figstyle as fs
 
-fs.FIGDIR = r"E:\Study\人体参数化技术\人体参数化技术学习\books\frontier\images"
+fs.FIGDIR = r"E:\Study\人工智能系列\人体参数化技术\人体参数化技术学习\books\frontier\images"
 
 
 def fig_data_map():

@@ -6,7 +6,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib.patches import Polygon, Ellipse, Circle, FancyBboxPatch
 
-sys.path.insert(0, r"E:\Study\人体参数化技术\人体参数化技术学习\books\code")
+sys.path.insert(0, r"E:\Study\人工智能系列\人体参数化技术\人体参数化技术学习\books\code")
 import figstyle as fs
 
 fs.FIGDIR = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(

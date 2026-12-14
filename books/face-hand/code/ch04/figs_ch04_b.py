@@ -3,11 +3,11 @@
 import sys
 import numpy as np
 
-sys.path.insert(0, "E:/Study/人体参数化技术/人体参数化技术学习/books/code")
+sys.path.insert(0, "E:/Study/人工智能系列/人体参数化技术/人体参数化技术学习/books/code")
 import figstyle as fs
 from matplotlib.patches import Ellipse, Rectangle
 
-fs.FIGDIR = "E:/Study/人体参数化技术/人体参数化技术学习/books/face-hand/images"
+fs.FIGDIR = "E:/Study/人工智能系列/人体参数化技术/人体参数化技术学习/books/face-hand/images"
 
 
 def mouth(ax, cx, cy, w, h, color=fs.INK, lw=1.4, teeth=True, z=3):

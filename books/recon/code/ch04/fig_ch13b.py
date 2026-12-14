@@ -5,14 +5,14 @@
 右：几种表示的单帧渲染耗时量级（示意，1080p）。
 """
 import sys
-sys.path.insert(0, r"E:\Study\人体参数化技术\人体参数化技术学习\books\code")
+sys.path.insert(0, r"E:\Study\人工智能系列\人体参数化技术\人体参数化技术学习\books\code")
 import numpy as np
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import figstyle as fs
 
-fs.FIGDIR = r"E:\Study\人体参数化技术\人体参数化技术学习\books\recon\images"
+fs.FIGDIR = r"E:\Study\人工智能系列\人体参数化技术\人体参数化技术学习\books\recon\images"
 
 
 def fig_cost():

@@ -7,7 +7,7 @@ fig04-03 高斯-牛顿 / 梯度下降 / LM 的迭代轨迹
 fig04-04 位姿-路标问题的 H 矩阵块稀疏结构
 """
 import sys, os
-sys.path.insert(0, r"E:\Study\人体参数化技术\人体参数化技术学习\book\code")
+sys.path.insert(0, r"E:\Study\人工智能系列\人体参数化技术\人体参数化技术学习\books\code")
 import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib.patches import Circle, Ellipse, Polygon, Rectangle, FancyArrowPatch

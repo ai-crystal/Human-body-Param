@@ -1,11 +1,11 @@
 # -*- coding: utf-8 -*-
 """第 1 章 图 1-5：SMAL 的三类失败与检查方法。"""
 import sys, os
-sys.path.insert(0, r"E:\Study\人体参数化技术\人体参数化技术学习\books\code")
+sys.path.insert(0, r"E:\Study\人工智能系列\人体参数化技术\人体参数化技术学习\books\code")
 import matplotlib.pyplot as plt
 import figstyle as fs
 
-fs.FIGDIR = r"E:\Study\人体参数化技术\人体参数化技术学习\books\frontier\images"
+fs.FIGDIR = r"E:\Study\人工智能系列\人体参数化技术\人体参数化技术学习\books\frontier\images"
 
 
 def fig_failure_map():

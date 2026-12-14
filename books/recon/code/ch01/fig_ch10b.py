@@ -6,14 +6,14 @@
     最优点由形状先验决定，而不是由图像决定。
 """
 import sys
-sys.path.insert(0, r"E:\Study\人体参数化技术\人体参数化技术学习\books\code")
+sys.path.insert(0, r"E:\Study\人工智能系列\人体参数化技术\人体参数化技术学习\books\code")
 import numpy as np
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import figstyle as fs
 
-fs.FIGDIR = r"E:\Study\人体参数化技术\人体参数化技术学习\books\recon\images"
+fs.FIGDIR = r"E:\Study\人工智能系列\人体参数化技术\人体参数化技术学习\books\recon\images"
 
 F_PX = 1000.0          # 焦距（像素）
 H_PX = 425.0           # 人在图像里占的高度（像素）

@@ -5,10 +5,10 @@ import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib.patches import Rectangle
 
-sys.path.insert(0, "E:/Study/人体参数化技术/人体参数化技术学习/books/code")
+sys.path.insert(0, "E:/Study/人工智能系列/人体参数化技术/人体参数化技术学习/books/code")
 import figstyle as fs
 
-fs.FIGDIR = "E:/Study/人体参数化技术/人体参数化技术学习/books/face-hand/images"
+fs.FIGDIR = "E:/Study/人工智能系列/人体参数化技术/人体参数化技术学习/books/face-hand/images"
 
 # 每行：关节名，以及三个轴角分量在解剖上是否有意义（2 = 主要自由度，1 = 有限，0 = 几乎不用）
 ROWS = [

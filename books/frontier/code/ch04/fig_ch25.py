@@ -1,13 +1,13 @@
 # -*- coding: utf-8 -*-
 """第 25 章插图：生成模型与基础模型。"""
 import sys, os
-sys.path.insert(0, r"E:\Study\人体参数化技术\人体参数化技术学习\books\code")
+sys.path.insert(0, r"E:\Study\人工智能系列\人体参数化技术\人体参数化技术学习\books\code")
 import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyArrowPatch
 import figstyle as fs
 
-fs.FIGDIR = "E:/Study/人体参数化技术/人体参数化技术学习/books/frontier/images"
+fs.FIGDIR = "E:/Study/人工智能系列/人体参数化技术/人体参数化技术学习/books/frontier/images"
 
 
 def fig_diffusion():

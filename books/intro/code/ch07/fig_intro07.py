@@ -2,7 +2,7 @@
 """入门册第 7 章插图：图 7-1 应用地图（八类场景 + 输出 + 精度/时延档位）。"""
 import sys, os
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, r"E:\Study\人体参数化技术\人体参数化技术学习\books\code")
+sys.path.insert(0, r"E:\Study\人工智能系列\人体参数化技术\人体参数化技术学习\books\code")
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
